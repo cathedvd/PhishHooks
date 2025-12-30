@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="bg-animation"></div>
+  
+  <div class="container">
+    <div class="header">
+      <img src="logo.png" alt="PhishHooks Logo" class="logo">
+      <h2 class="title">PhishHooks</h2>
+      <p class="subtitle">Real-time URL threat detection</p>
+    </div>
+
+    <input type="text" id="urlInput" placeholder="Enter URL" />
+    <button id="checkBtn">Scan URL</button>
+
+    <button id="toggleTooltipBtn" class="toggle-btn">Tooltip: Loading...</button>
+
+    <div id="result"></div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
